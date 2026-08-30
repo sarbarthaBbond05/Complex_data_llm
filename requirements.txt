@@ -1,0 +1,9 @@
+langchain
+langchain-google-genai
+chromadb
+pandas
+openpyxl
+pypdf
+pillow
+python-dotenv
+streamlit
